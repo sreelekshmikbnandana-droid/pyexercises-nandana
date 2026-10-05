@@ -33,7 +33,7 @@ DELIVERABLE
 
 
 
-list1=
+list1=["anem", "name"]
 
 
 
